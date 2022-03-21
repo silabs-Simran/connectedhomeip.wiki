@@ -1,1 +1,1 @@
-footer
+What’s Next… The matter is still under development, but features are growing relatively fast. You can check the Matter Github page to stay up to date. Moreover, you can check out the OTA example on Github
