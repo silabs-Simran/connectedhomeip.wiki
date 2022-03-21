@@ -56,29 +56,30 @@ Thunderboard Sense 2 (BRD4166A) for the End device.
 ## Walkthrough Guide: Getting Start with Matter Project
 Follow the underline KBAs to setup the Matter project and test sending the commands to the end device. The initial setup time may vary depending on your internet speed.
 
-1. Prerequisites to setup Raspberry Pi 4 (Estimate: 1 hour)
+1. [Prerequisites to setup Raspberry Pi 4 ](https://community.silabs.com/s/article/setup-rpi4-matter-development?language=en_US)(Estimate: 1 hour)
 
-2. Building Radio Co-processor (RCP) (Estimate: 10 min)
+2. [Building Radio Co-processor (RCP)](https://community.silabs.com/s/article/building-rpc?language=en_US) (Estimate: 10 min)
 
-3. Commit hash required: ec69725
+ > Commit hash required: ec69725
 
-4. Build OpenThread Border Router Docker (Estimate 10 min)
+3. Build OpenThread Border Router 
+>  [Using Docker](https://community.silabs.com/s/article/Border-Router-Docker?language=en_US) (Estimate 10 min)
 
-> You can also setup Manual OTBR. (Estimate time 30 mins)
+> [Using Manual OTBR Setup.](https://community.silabs.com/s/article/Build-OpenThread-Border-Router?language=en_US) (Estimate time 30 mins)
 
 > > For manual OTBR use the following commit: 72bb3d456
 
-5. Dev Environment Setup
+4. [Dev Environment Setup](https://community.silabs.com/s/article/Matter-Dev-Environment-Setup)
 
 > You need to run the environment setup on both Ubuntu VM and Raspberry Pi4.(Estimate: 25min on Ubuntu VM and 40min on Raspberry Pi 4)
 
 > > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
-6. Building and Running Lighting App (Estimate: 20 min)
+6. [Building and Running Lighting App](https://community.silabs.com/s/article/Matter-Build-Running-Lightning-Example) (Estimate: 20 min)
 
 > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
-7. Chip-tool Commissioning End Device (Estimate: 20 min)
+7. [Chip-tool Commissioning End Device](https://community.silabs.com/s/article/Matter-Chip-Tool-commissioning) (Estimate: 20 min)
 
 > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
