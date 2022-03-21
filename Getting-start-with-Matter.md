@@ -83,5 +83,5 @@ Follow the underline KBAs to setup the Matter project and test sending the comma
 
 > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
-Note: Commit hash must be same for both building the lightning app and Chip-tool for RaspberryPi 4
+**Note:** _Commit hash must be same for both building the lightning app and Chip-tool for RaspberryPi 4_
  
