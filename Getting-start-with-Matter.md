@@ -54,7 +54,7 @@ Thunderboard Sense 2 (BRD4166A) for the End device.
 
  
 ## Walkthrough Guide: Getting Start with Matter Project
-Follow the underline KBAs to setup the Matter project and test sending the commands to the end device. The initial setup time may vary depending on your internet speed.
+Follow the underline KBAs to set up the Matter project and test sending the commands to the end device. The initial setup time may vary depending on your internet speed.
 
 1. [Prerequisites to setup Raspberry Pi 4 ](https://community.silabs.com/s/article/setup-rpi4-matter-development?language=en_US)(Estimate: 1 hour)
 
@@ -71,7 +71,7 @@ Follow the underline KBAs to setup the Matter project and test sending the comma
 
 4. [Dev Environment Setup](https://community.silabs.com/s/article/Matter-Dev-Environment-Setup)
 
-> You need to run the environment setup on both Ubuntu VM and Raspberry Pi4.(Estimate: 25min on Ubuntu VM and 40min on Raspberry Pi 4)
+> You need to run the environment setup on both Ubuntu VM and Raspberry Pi4. (Estimate: 25min on Ubuntu VM and 40min on Raspberry Pi 4)
 
 > > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
@@ -83,5 +83,5 @@ Follow the underline KBAs to setup the Matter project and test sending the comma
 
 > Commit hash required: b0af6ba42b6ce494748f18ecf3e054a400b8f45b
 
-**Note:** _Commit hash must be same for both building the lightning app and Chip-tool for RaspberryPi 4_
+**Note:** _Commit hash must be the same for both building the lightning app and Chip-tool for RaspberryPi 4_
  
