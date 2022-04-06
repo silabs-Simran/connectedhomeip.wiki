@@ -56,9 +56,9 @@ Thunderboard Sense 2 (BRD4166A) for the End device.
 ## Walkthrough Guide: Getting Start with Matter Project
 Follow the underline KBAs to set up the Matter project and test sending the commands to the end device. The initial setup time may vary depending on your internet speed.
 
-1. [Prerequisites to setup Raspberry Pi 4 ](https://community.silabs.com/s/article/setup-rpi4-matter-development?language=en_US)(Estimate: 1 hour)
+1. [Prerequisites to setup Raspberry Pi 4 ]()(Estimate: 1 hour)
 
-2. [Building Radio Co-processor (RCP)](https://community.silabs.com/s/article/building-rpc?language=en_US) (Estimate: 10 min)
+2. [Building Radio Co-processor (RCP)](https://github.com/silabs-Simran/connectedhomeip/wiki/Matter:-Prerequisites-to-setup-Raspberry-Pi-4] (Estimate: 10 min)
 
  > Commit hash required: ec69725
 
